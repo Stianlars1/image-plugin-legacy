@@ -36,3 +36,19 @@ export TINIFY_API_KEY=tnf_live_...
 - Not affiliated with Tinify B.V. or TinyPNG.
 
 MIT (c) Stian Larsen
+
+## Install the skill in any agent (70+ supported)
+
+The `tinify-images` skill also works standalone via [skills.sh](https://www.skills.sh):
+
+```sh
+npx skills add Stianlars1/tinify-claude-plugin
+```
+
+## Codex users
+
+No plugin needed for the MCP tools:
+
+```sh
+codex mcp add tinify --env TINIFY_API_KEY=tnf_live_... -- npx -y @tinify-dev/mcp
+```
