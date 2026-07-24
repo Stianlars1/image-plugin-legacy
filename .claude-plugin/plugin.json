@@ -7,7 +7,7 @@
     "url": "https://tinify.dev"
   },
   "homepage": "https://tinify.dev/developers",
-  "repository": "https://github.com/Stianlars1/tinify-claude-plugin",
+  "repository": "https://github.com/Stianlars1/tinify-plugin",
   "license": "MIT",
   "keywords": ["images", "compression", "webp", "avif", "mcp", "image-optimization"],
   "mcpServers": {

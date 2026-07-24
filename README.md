@@ -8,7 +8,7 @@ via the [tinify.dev](https://tinify.dev) API. Ships the
 ## Install
 
 ```
-/plugin marketplace add Stianlars1/tinify-claude-plugin
+/plugin marketplace add Stianlars1/tinify-plugin
 /plugin install tinify@tinify
 ```
 
@@ -42,7 +42,7 @@ MIT (c) Stian Larsen
 The `tinify-images` skill also works standalone via [skills.sh](https://www.skills.sh):
 
 ```sh
-npx skills add Stianlars1/tinify-claude-plugin
+npx skills add Stianlars1/tinify-plugin
 ```
 
 ## Codex users
