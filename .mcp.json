@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tinify": {
+      "command": "npx",
+      "args": ["-y", "@tinify-dev/mcp"],
+      "env": {
+        "TINIFY_API_KEY": "${TINIFY_API_KEY}"
+      }
+    }
+  }
+}
