@@ -1,5 +1,10 @@
 # Tinify plugin for Claude Code
 
+**Tinify is now Smally.** For new installs, use the [Smally plugin for Claude Code](https://github.com/Stianlars1/smally-plugin) and install `smally@smally`. The new image skill is `smally-images`. If you already use the Tinify plugin, add Smally and verify it works before removing the old plugin.
+
+<details>
+<summary>Historical Tinify instructions for existing installations</summary>
+
 Image tools for Claude: compression, resizing, cropping, and format conversion
 via the [tinify.dev](https://tinify.dev) API. Ships the
 [@tinify-dev/mcp](https://www.npmjs.com/package/@tinify-dev/mcp) server plus a
@@ -52,3 +57,5 @@ No plugin needed for the MCP tools:
 ```sh
 codex mcp add tinify --env TINIFY_API_KEY=tnf_live_... -- npx -y @tinify-dev/mcp
 ```
+
+</details>
