@@ -1,19 +1,29 @@
 {
   "name": "tinify",
-  "description": "Compress, resize, crop, and convert images from Claude via the Tinify.dev API - MCP tools plus an image-optimization skill. Free tier: 500 operations/month.",
+  "description": "Legacy plugin for existing installations. For new installs, use smally@smally from Stianlars1/smally-plugin.",
   "version": "1.0.0",
   "author": {
     "name": "Stian Larsen",
-    "url": "https://tinify.dev"
+    "url": "https://github.com/Stianlars1"
   },
-  "homepage": "https://tinify.dev/developers",
+  "homepage": "https://smally.app/mcp",
   "repository": "https://github.com/Stianlars1/tinify-plugin",
   "license": "MIT",
-  "keywords": ["images", "compression", "webp", "avif", "mcp", "image-optimization"],
+  "keywords": [
+    "images",
+    "compression",
+    "webp",
+    "avif",
+    "mcp",
+    "image-optimization"
+  ],
   "mcpServers": {
     "tinify": {
       "command": "npx",
-      "args": ["-y", "@tinify-dev/mcp"],
+      "args": [
+        "-y",
+        "@tinify-dev/mcp"
+      ],
       "env": {
         "TINIFY_API_KEY": "${TINIFY_API_KEY}"
       }

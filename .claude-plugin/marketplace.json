@@ -5,14 +5,13 @@
     "url": "https://github.com/Stianlars1"
   },
   "metadata": {
-    "description": "Image tools for Claude: compression, resizing, cropping, and format conversion via tinify.dev",
-    "website": "https://tinify.dev"
+    "description": "Legacy plugin for existing installations. For new installs, use smally@smally from Stianlars1/smally-plugin."
   },
   "plugins": [
     {
       "name": "tinify",
       "source": "./",
-      "description": "Compress, resize, crop, and convert images via the Tinify.dev API (MCP server + skill). 500 free operations/month.",
+      "description": "Legacy plugin for existing installations. For new installs, use smally@smally from Stianlars1/smally-plugin.",
       "version": "1.0.0",
       "category": "productivity"
     }
